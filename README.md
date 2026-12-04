@@ -118,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/ganesh036m2/leetcode/tree/master/0013-roman-to-integer) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/ganesh036m2/leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [2120-execution-of-all-suffix-instructions-staying-in-a-grid](https://github.com/ganesh036m2/leetcode/tree/master/2120-execution-of-all-suffix-instructions-staying-in-a-grid) |
+| [3884-first-matching-character-from-both-ends](https://github.com/ganesh036m2/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Recursion
 |  |
 | ------- |
@@ -258,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/ganesh036m2/leetcode/tree/master/0011-container-with-most-water) |
 | [0075-sort-colors](https://github.com/ganesh036m2/leetcode/tree/master/0075-sort-colors) |
+| [3884-first-matching-character-from-both-ends](https://github.com/ganesh036m2/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Counting Sort
 |  |
 | ------- |
