@@ -261,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/ganesh036m2/leetcode/tree/master/0011-container-with-most-water) |
 | [0075-sort-colors](https://github.com/ganesh036m2/leetcode/tree/master/0075-sort-colors) |
+| [0876-middle-of-the-linked-list](https://github.com/ganesh036m2/leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ganesh036m2/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Counting Sort
 |  |
@@ -290,4 +291,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ganesh036m2/leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+## Linked List
+|  |
+| ------- |
+| [0876-middle-of-the-linked-list](https://github.com/ganesh036m2/leetcode/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
