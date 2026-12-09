@@ -48,9 +48,8 @@ class Solution {
            }
            a=a.next;
         }
-         ListNode dummy = new ListNode(0);
+        ListNode dummy = new ListNode(0);
         ListNode tail = dummy;
-
         for (ListNode node : fp) {
             tail.next = node;
             tail = tail.next;
@@ -60,8 +59,6 @@ class Solution {
             tail=tail.next;
         }
         tail.next = null;
-
         return dummy.next; 
-
     }
 }
