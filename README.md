@@ -274,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/ganesh036m2/leetcode/tree/master/0011-container-with-most-water) |
+| [0061-rotate-list](https://github.com/ganesh036m2/leetcode/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/ganesh036m2/leetcode/tree/master/0075-sort-colors) |
 | [0876-middle-of-the-linked-list](https://github.com/ganesh036m2/leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ganesh036m2/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
@@ -311,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/ganesh036m2/leetcode/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/ganesh036m2/leetcode/tree/master/0021-merge-two-sorted-lists) |
+| [0061-rotate-list](https://github.com/ganesh036m2/leetcode/tree/master/0061-rotate-list) |
 | [0876-middle-of-the-linked-list](https://github.com/ganesh036m2/leetcode/tree/master/0876-middle-of-the-linked-list) |
 ## Pigeonhole Principle
 |  |
