@@ -1,10 +1,10 @@
 class Solution {
     public List<String> buildArray(int[] target, int n) {
         List <String> a=new ArrayList<>();
-        int i=0;
+        int i=1;
         for(int num:target)
         {
-            while(i<num-1)
+            while(i<num)
             {
                 a.add("Push");
                 a.add("Pop");
