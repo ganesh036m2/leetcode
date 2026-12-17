@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/ganesh036m2/leetcode/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/ganesh036m2/leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/ganesh036m2/leetcode/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
+| [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/ganesh036m2/leetcode/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/ganesh036m2/leetcode/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ganesh036m2/leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/ganesh036m2/leetcode/tree/master/3483-unique-3-digit-even-numbers) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0006-zigzag-conversion](https://github.com/ganesh036m2/leetcode/tree/master/0006-zigzag-conversion) |
 | [0013-roman-to-integer](https://github.com/ganesh036m2/leetcode/tree/master/0013-roman-to-integer) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/ganesh036m2/leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/ganesh036m2/leetcode/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [1844-replace-all-digits-with-characters](https://github.com/ganesh036m2/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [2120-execution-of-all-suffix-instructions-staying-in-a-grid](https://github.com/ganesh036m2/leetcode/tree/master/2120-execution-of-all-suffix-instructions-staying-in-a-grid) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ganesh036m2/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
@@ -306,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0274-h-index](https://github.com/ganesh036m2/leetcode/tree/master/0274-h-index) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/ganesh036m2/leetcode/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
+| [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/ganesh036m2/leetcode/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 ## Quicksort
 |  |
 | ------- |
