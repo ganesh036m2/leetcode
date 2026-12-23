@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/ganesh036m2/leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/ganesh036m2/leetcode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ganesh036m2/leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3979-maximum-valid-pair-sum](https://github.com/ganesh036m2/leetcode/tree/master/3979-maximum-valid-pair-sum) |
 | [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/ganesh036m2/leetcode/tree/master/4048-count-values-with-equally-spaced-occurrences-i) |
 ## Hash Table
 |  |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1863-sum-of-all-subset-xor-totals](https://github.com/ganesh036m2/leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ganesh036m2/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3483-unique-3-digit-even-numbers](https://github.com/ganesh036m2/leetcode/tree/master/3483-unique-3-digit-even-numbers) |
+| [3979-maximum-valid-pair-sum](https://github.com/ganesh036m2/leetcode/tree/master/3979-maximum-valid-pair-sum) |
 ## Dynamic Programming
 |  |
 | ------- |
